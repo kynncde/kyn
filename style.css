@@ -19,8 +19,6 @@ img {
   object-fit: cover;
 }
 
-/* ================= NAVBAR ================= */
-
 .navbar {
   width: calc(100% - 64px);
   min-height: 87px;
@@ -29,20 +27,12 @@ img {
   position: sticky;
   top: 10px;
   z-index: 100;
-
   display: flex;
   align-items: center;
   gap: 20px;
-
   border: 3px solid black;
   border-radius: 20px;
-
-  background: linear-gradient(
-    90deg,
-    #a6d4a8,
-    #b57f6b,
-    #e84648
-  );
+  background: linear-gradient(90deg, #a6d4a8, #b57f6b, #e84648);
 }
 
 .brand {
@@ -56,10 +46,8 @@ img {
 .brand-icon {
   width: 52px;
   height: 52px;
-
   display: grid;
   place-items: center;
-
   border-radius: 50%;
   background: #5a5a5a;
   color: white;
@@ -72,16 +60,14 @@ nav {
 
 nav a {
   padding: 12px 16px;
-
   color: #a83a3c;
   text-decoration: none;
-
   font-size: 21px;
   border-radius: 12px;
 }
 
 nav a:hover {
-  background: rgba(255, 255, 255, 0.35);
+  background: rgba(255,255,255,.35);
 }
 
 nav .home-btn {
@@ -89,16 +75,11 @@ nav .home-btn {
   background: #a83a3c;
 }
 
-/* ================= HOME ================= */
-
 .hero {
   min-height: 680px;
-
   padding: 100px 7% 60px;
-
   display: grid;
   grid-template-columns: 45% 55%;
-
   align-items: center;
   gap: 30px;
 }
@@ -106,12 +87,9 @@ nav .home-btn {
 .hero-photo {
   width: min(364px, 80%);
   aspect-ratio: 1;
-
   margin: auto;
-
   border-radius: 50%;
-
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 8px 25px rgba(0,0,0,.2);
 }
 
 .hero-content h1 {
@@ -121,13 +99,8 @@ nav .home-btn {
 
 .hero-content p {
   max-width: 600px;
-
-  font: 24px/1.55 "Playfair Display",
-    Georgia,
-    serif;
+  font: 24px/1.55 "Playfair Display", Georgia, serif;
 }
-
-/* ================= STATISTIK ================= */
 
 .stats {
   display: flex;
@@ -138,120 +111,84 @@ nav .home-btn {
 .stats div {
   width: 170px;
   height: 130px;
-
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-
   background: #edd8ff;
 }
 
 .stats strong {
-  font: 500 57px/1 "Roboto",
-    Arial,
-    sans-serif;
+  font: 500 57px/1 "Roboto", Arial, sans-serif;
 }
 
 .stats span {
-  font: 14px "Inter",
-    Arial,
-    sans-serif;
+  font: 14px "Inter", Arial, sans-serif;
 }
-
-/* ================= PEMBATAS ================= */
 
 .divider {
   height: 12px;
   background: black;
 }
 
-/* ================= SECTION UMUM ================= */
-
 .section {
   margin: 55px 3%;
   padding: 55px 35px;
-
   border-radius: 50px;
-
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 4px 20px rgba(0,0,0,.35);
 }
 
 .section h2 {
   margin: 0 0 35px;
-
-  font: 40px "Playfair Display",
-    Georgia,
-    serif;
-
+  font: 40px "Playfair Display", Georgia, serif;
   text-decoration: underline;
 }
 
-/* ================= PROFIL ================= */
-
 .profile-section {
-  background: #B8B68F;
+  background: linear-gradient(180deg,#726b6b,#fff6f6 45%,#ababab);
 }
 
 .profile-layout {
   display: grid;
-
   grid-template-columns: 1fr 1.2fr;
-
   gap: 50px;
-
   align-items: center;
 }
 
 .profile-text {
-  font: 28px/1.5 "Playfair Display",
-    Georgia,
-    serif;
+  font: 28px/1.5 "Playfair Display", Georgia, serif;
 }
-
-/* ================= GALERI ================= */
 
 .gallery {
   display: grid;
-
   grid-template-columns: repeat(2, 1fr);
-
   gap: 18px;
 }
 
 .gallery img {
   width: 100%;
   height: 190px;
-
   border-radius: 15px;
 }
 
-/* ================= PENDIDIKAN ================= */
-
 .education-section {
-  background: #B8B68F;
+  background: linear-gradient(180deg,#494444,#f2e9e9 49%,#b19d9d);
 }
 
 .education-section h2 {
-  color: #111;
+  color: #f0e1e1;
   text-align: center;
 }
 
 .education-intro {
   max-width: 500px;
-
-  font: 30px/1.4 "Roboto",
-    Arial,
-    sans-serif;
+  font: 30px/1.4 "Roboto", Arial, sans-serif;
 }
 
 .education-grid {
   display: grid;
-
   grid-template-columns: repeat(4, 1fr);
-
   gap: 25px;
-
   margin-top: 45px;
 }
 
@@ -262,127 +199,85 @@ nav .home-btn {
 .education-grid img {
   width: 100%;
   height: 190px;
-
   border-radius: 30px;
 }
 
 .education-grid h3 {
   margin: 10px 0 4px;
-
-  font: 32px "Playfair Display",
-    Georgia,
-    serif;
+  font: 32px "Playfair Display", Georgia, serif;
 }
 
 .education-grid p {
   margin: 0;
-
-  font: 25px "Playfair Display",
-    Georgia,
-    serif;
+  font: 25px "Playfair Display", Georgia, serif;
 }
 
-/* ================= HOBI ================= */
-
 .hobby-section {
-  background: #B8B68F;
-
+  background: white;
   box-shadow: none;
 }
 
 .hobby-layout {
   display: grid;
-
   grid-template-columns: 1fr 1fr;
-
   gap: 55px;
-
   align-items: center;
 }
 
 .hobby-layout > p {
-  font: 23px/1.7 "Work Sans",
-    Arial,
-    sans-serif;
+  font: 23px/1.7 "Work Sans", Arial, sans-serif;
 }
 
 .hobby-gallery img {
   height: 150px;
 }
 
-/* ================= KONTAK ================= */
-
 .contact-section {
-  background: #B8B68F;
-
+  background: white;
   box-shadow: none;
-
   border-radius: 0;
 }
 
 .social-list {
   max-width: 520px;
-
   display: grid;
-
   gap: 18px;
 }
 
 .social {
   display: flex;
-
   align-items: center;
-
   gap: 18px;
-
   padding: 12px;
-
   border-radius: 18px;
-
   background: #f1efff;
-
   color: #111;
-
   text-decoration: none;
-
-  transition: 0.2s;
+  transition: .2s;
 }
 
 .social:hover {
   transform: translateY(-3px);
-
-  box-shadow:
-    0 5px 15px rgba(0, 0, 0, 0.18);
+  box-shadow: 0 5px 15px rgba(0,0,0,.18);
 }
 
 .social img {
   width: 80px;
   height: 80px;
-
   border-radius: 50%;
 }
 
 .social span {
-  font: 25px "Ovo",
-    Georgia,
-    serif;
+  font: 25px "Ovo", Georgia, serif;
 }
-
-/* ================= TOMBOL KEMBALI ================= */
 
 .back-home {
   display: inline-block;
-
   margin-top: 40px;
-
   padding: 12px 20px;
-
   border-radius: 12px;
-
   background: #292173;
-
   color: white;
-
   text-decoration: none;
 }
 
@@ -390,28 +285,18 @@ nav .home-btn {
   background: #4037a0;
 }
 
-/* ================= FOOTER ================= */
-
 footer {
   min-height: 157px;
-
   display: grid;
   place-items: center;
-
   background: #292173;
-
   color: white;
 }
 
-/* ================= TABLET ================= */
-
 @media (max-width: 900px) {
-
   .navbar {
     width: calc(100% - 24px);
-
     margin: 10px 12px 0;
-
     flex-wrap: wrap;
   }
 
@@ -421,15 +306,12 @@ footer {
 
   nav {
     width: 100%;
-
     overflow-x: auto;
   }
 
   nav a {
     white-space: nowrap;
-
     font-size: 16px;
-
     padding: 8px 10px;
   }
 
@@ -449,7 +331,6 @@ footer {
 
   .stats {
     justify-content: center;
-
     flex-wrap: wrap;
   }
 
@@ -458,15 +339,10 @@ footer {
   }
 }
 
-/* ================= HP ================= */
-
 @media (max-width: 520px) {
-
   .section {
     margin: 25px 12px;
-
     padding: 30px 20px;
-
     border-radius: 28px;
   }
 
@@ -483,11 +359,6 @@ footer {
     font-size: 23px;
   }
 
-  .gallery,
-  .education-grid {
-    grid-template-columns: 1fr;
-  }
-}
   .gallery,
   .education-grid {
     grid-template-columns: 1fr;
